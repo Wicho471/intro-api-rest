@@ -1,0 +1,10 @@
+Estoy trabajando con mockAPI mi API REST esta en la ruta https://68bb0de384055bce63f104a5.mockapi.io/api/v1/dispositivos_IoT, los campos de mi recurso son:
+id -> ID única del dispositivo
+name -> Nombre del dispositivo
+status -> Valores que pueden ser: ADELANTE, ATRAS, DETENER, ADELANDE DERECHA, ADELANTE IZQUIRDA, ATRAS DERECHA, GIRO 90° DERECHA, GIRO 90° IZQUIERDA, GIRO 360° DERECHA, GIRO 360° IZQUIERDA
+ip -> Valor de la IP pública del cliente
+date -> Fecha y hora de la operación en zona horaria de la CDMX
+
+Necesito una aplicación web que me permita agregar registros a mi recurso por medio del campo estatus. Una tabla que me permita visualizar los últimos 5 registros. Quiero ver el último valor del estatus. Utiliza Fetch con javascript vanilla. Utiliza HTML y JS en archivos separados, Utiliza bootstrap 5 para que mi aplicacion sea atractiva. Utiliza una Navbar y footer con los datos del con los datos del programador. Muéstrame la estructura del proyecyo. 
+
+Añadir una segunda escena con la misma estrucutra dentro del mismo proyecto en la que aparezcan MAXIMO 10 ELEMENTOS NO MAS SI ES QUE HAY MAS, la cual se actualice cada 2 segundos, debe de haber un boton para cambiar de escena entre estas dos
